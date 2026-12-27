@@ -12,6 +12,14 @@ const historyList = document.getElementById('historyList');
 const clearHistoryBtn = document.getElementById('clearHistoryBtn');
 const amountMessage = document.getElementById('amountMessage');
 
+const cardBtn = document.querySelector(".card-button");
+
+cardBtn?.addEventListener("click", () => {
+  if (typeof gtag === "function") {
+    gtag("event", "card-button-clicked");
+  }
+});
+
 const state = {
   entries: []
 };
