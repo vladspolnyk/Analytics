@@ -14,10 +14,13 @@ const amountMessage = document.getElementById('amountMessage');
 
 const cardBtn = document.querySelector(".card-button");
 
-cardBtn?.addEventListener("click", () => {
-  if (typeof gtag === "function") {
-    gtag("event", "card-button-clicked");
+const btn = document.querySelector('.order-btn');
+
+btn?.addEventListener('click', () => {
+  if (typeof gtag === 'function') {
+    gtag('event', 'order_button_clicked');
   }
+  console.log('Клик зафиксирован');
 });
 
 const state = {
