@@ -16,9 +16,9 @@ const cardBtn = document.querySelector(".card-button");
 
 const btn = document.querySelector('.order-btn');
 
-btn?.addEventListener('click', () => {
+btn.addEventListener('click', () => {
   if (typeof gtag === 'function') {
-    gtag('event', 'order_button_clicked');
+    gtag('event', 'tiny-btn');
   }
   console.log('Клик зафиксирован');
 });
